@@ -22,7 +22,6 @@ h1 {
 
 .choice:hover {
   cursor: pointer;
-  background-color: #081b31;
 }
 
 img {
@@ -30,6 +29,22 @@ img {
   width: 150px;
   object-fit: cover;
   border-radius: 50%;
+}
+
+img {
+  height: 150px;
+  width: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+  transform-origin: center center;
+  will-change: transform, box-shadow;
+}
+
+img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(8,27,49,0.18), 0 0 24px rgba(8,27,49,0.10);
+  z-index: 2;
 }
 
 .choices {
